@@ -1,4 +1,6 @@
 # Glow Beauty Studio – Bootstrap Single Page Website
+Live link:-
+https://simran-2024581.github.io/Beautyweb/
 
 This project is a single-page responsive beauty studio website built with Bootstrap 5 for the Advanced Web Programming – Bootstrap Lab.
 

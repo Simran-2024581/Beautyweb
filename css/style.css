@@ -1,0 +1,359 @@
+/* =========================
+   Color Theme & Base Styles
+========================= */
+:root {
+    --beauty-bg: hsl(330, 45%, 98%);
+    --beauty-primary: hsl(332, 69%, 52%);
+    --beauty-primary-dark: hsl(332, 69%, 40%);
+    --beauty-accent: hsl(27, 85%, 55%);
+    --beauty-text-main: hsl(210, 15%, 15%);
+    --beauty-text-muted: hsl(210, 10%, 45%);
+    --beauty-card-bg: #ffffff;
+    --beauty-border-soft: rgba(148, 163, 184, 0.35);
+}
+
+/* Smooth scrolling when clicking navbar links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Global body styles */
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: var(--beauty-text-main);
+    background-color: var(--beauty-bg);
+    line-height: 1.7;
+    padding-top: 72px; /* offset for fixed navbar */
+}
+
+/* All sections share the same vertical spacing */
+section {
+    padding: 4rem 0;
+}
+
+/* =========================
+   Navbar Styling
+========================= */
+.navbar {
+    background-color: #ffffff;
+    box-shadow: 0 0.35rem 1.1rem rgba(15, 23, 42, 0.08);
+}
+
+.navbar-brand {
+    color: var(--beauty-primary-dark);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.nav-link {
+    font-size: 0.95rem;
+}
+
+.nav-link:hover {
+    color: var(--beauty-primary);
+}
+
+/* =========================
+   Hero Section
+========================= */
+.hero-section {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    background: radial-gradient(circle at top left, hsla(332, 69%, 92%, 0.9), #fff);
+}
+
+/* Main hero image */
+.hero-img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 1.25rem;
+    box-shadow: 0 1rem 2.4rem rgba(15, 23, 42, 0.15);
+}
+
+/* Buttons styling */
+.btn-primary {
+    background-color: var(--beauty-primary);
+    border-color: var(--beauty-primary);
+    border-radius: 999px;
+    padding: 0.65rem 1.7rem;
+    font-weight: 600;
+}
+
+.btn-outline-primary {
+    color: var(--beauty-primary);
+    border-radius: 999px;
+}
+
+/* =========================
+   Section Titles
+========================= */
+.section-title {
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    color: var(--beauty-primary-dark);
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+    text-align: center;
+}
+
+.section-subtitle {
+    font-size: 1rem;
+    color: var(--beauty-text-main);
+    max-width: 540px;
+    margin: 0.5rem auto 0;
+    text-align: center;
+}
+
+/* =========================
+   Feature Boxes (Services)
+========================= */
+.feature-card {
+    background-color: var(--beauty-card-bg);
+    border-radius: 1.4rem;
+    box-shadow: 0 0.6rem 1.8rem rgba(15, 23, 42, 0.08);
+    border: 1px solid var(--beauty-border-soft);
+    overflow: hidden;
+}
+
+/* Colored header area inside each service card */
+.feature-header {
+    background-color: var(--beauty-primary);
+    padding: 1rem;
+}
+
+/* Icon styling inside header */
+.feature-header-icon {
+    font-size: 2rem;
+    color: #fff;
+}
+
+/* =========================
+   Alternating Info Rows (Part 4)
+========================= */
+#beauty-info {
+    background: radial-gradient(circle at top, #ffe9f4, #ffffff);
+}
+
+/* Space between each info row */
+#beauty-info .row {
+    margin-bottom: 3rem;
+}
+
+/* List spacing inside info section */
+#beauty-info ul {
+    padding-left: 1.2rem;
+}
+
+/* Default image styling for info section */
+#beauty-info img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 1.25rem;
+    box-shadow: 0 0.9rem 2.1rem rgba(15, 23, 42, 0.18);
+}
+
+/* Smaller images on mobile to fit screen */
+@media (max-width: 767px) {
+    #beauty-info img {
+        height: 260px;
+    }
+}
+
+/* Explicit class for info section images (used on new facial photo) */
+.info-img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 1.25rem;
+    box-shadow: 0 0.9rem 2.1rem rgba(15, 23, 42, 0.18);
+}
+
+@media (max-width: 767px) {
+    .info-img {
+        height: 260px;
+    }
+}
+
+/* =========================
+   Team Section – Instructor Cards
+========================= */
+#team {
+    background-color: #f9fafb;
+}
+
+/* Card for each instructor */
+.team-card {
+    background-color: #ffffff;
+    border-radius: 1.25rem;
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    box-shadow: 0 0.8rem 2rem rgba(15, 23, 42, 0.08);
+    transition: transform 0.25s;
+}
+
+.team-card:hover {
+    transform: translateY(-6px);
+}
+
+/* Circular instructor photo */
+.team-photo {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--beauty-primary);
+    margin: auto;
+}
+
+/* Social icons underneath instructor cards */
+.team-social i {
+    font-size: 1rem;
+    background: #f2f2f2;
+    padding: 6px;
+    border-radius: 50%;
+    margin: 0 4px;
+    transition: 0.2s;
+}
+
+.team-social i:hover {
+    background-color: var(--beauty-primary);
+    color: #ffffff;
+    cursor: pointer;
+}
+
+/* =========================
+   Carousel – Studio Highlights
+========================= */
+#highlights {
+    background: radial-gradient(circle at top, #ffe9f4, #ffffff);
+}
+
+/* Line-style indicators */
+#beautyCarousel .carousel-indicators button {
+    width: 32px;
+    height: 4px;
+    border-radius: 999px;
+    background-color: rgba(148, 163, 184, 0.6);
+    margin: 0 4px;
+    border: none;
+}
+
+#beautyCarousel .carousel-indicators .active {
+    background-color: var(--beauty-primary);
+}
+
+/* Equal height for carousel images */
+#beautyCarousel .carousel-inner img {
+    height: 380px;
+    object-fit: cover;
+    border-radius: 1.25rem;
+}
+
+/* Rounded corners for entire carousel */
+#beautyCarousel .carousel-inner {
+    border-radius: 1.25rem;
+    overflow: hidden;
+}
+
+/* Caption background at bottom of slides */
+#beautyCarousel .carousel-caption {
+    background: linear-gradient(
+        to top,
+        rgba(15, 23, 42, 0.85),
+        rgba(15, 23, 42, 0.05)
+    );
+    padding-bottom: 1.4rem;
+    font-size: 0.9rem;
+}
+
+/* Smaller carousel images on mobile */
+@media (max-width: 767px) {
+    #beautyCarousel .carousel-inner img {
+        height: 260px;
+    }
+}
+
+/* =========================
+   FAQ Accordion Styling
+========================= */
+#faq {
+    background: #ffffff;
+}
+
+/* Card style for each FAQ item */
+#faq .accordion-item {
+    border-radius: 1rem;
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    overflow: hidden;
+    margin-bottom: 1rem;
+    box-shadow: 0 0.6rem 1.4rem rgba(15, 23, 42, 0.08);
+}
+
+#faq .accordion-button {
+    font-weight: 500;
+    background-color: #f9f5fa;
+}
+
+/* Open-state styling */
+#faq .accordion-button:not(.collapsed) {
+    color: var(--beauty-primary-dark);
+    background-color: #fce7f3;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+/* =========================
+   Contact Section
+========================= */
+#contact-section {
+    background: #ffffff;
+}
+
+/* Box around the contact form */
+.contact-box {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 1rem;
+    border: 1px solid rgba(148,163,184,0.3);
+    box-shadow: 0 0.6rem 1.6rem rgba(0,0,0,0.06);
+}
+
+/* Right-side contact info list */
+.contact-info-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(148,163,184,0.25);
+    font-size: 0.95rem;
+}
+
+.contact-info-list li:last-child {
+    border-bottom: none;
+}
+
+/* Social media icon styling */
+.social-icons i {
+    font-size: 1.2rem;
+    margin-right: 12px;
+    padding: 10px;
+    background: #f1f1f1;
+    border-radius: 50%;
+    color: #555;
+    transition: 0.2s;
+}
+
+.social-icons i:hover {
+    background: var(--beauty-primary);
+    color: #fff;
+}
+
+/* =========================
+   Footer
+========================= */
+.footer-bg {
+    background-color: #f5e9f5;
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: var(--beauty-text-muted);
+    border-top: 1px solid var(--beauty-border-soft);
+}
